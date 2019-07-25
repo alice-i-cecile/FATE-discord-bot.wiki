@@ -6,7 +6,7 @@ In this help file, we use the following conventions:
 
 {}: required argument whose name may vary. Required arguments may be bypassed using the select command.
 
-[]: optional argument
+[]: optional argument that may be omitted
 
 The most basic set of commands you'll want to use are:
 
