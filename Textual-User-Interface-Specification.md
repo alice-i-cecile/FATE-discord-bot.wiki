@@ -51,7 +51,7 @@ deselect [data]: Clears all selections. Setting a [data] field clears only the s
 
 [data] push [object]: Pushes local state to remote backup for the specified object. [data] push does so for all objects of the [data] class, push does so for all objects in the local storage.
 
-# Gameplay
+# Skills
 
 roll [character] [skill] [modifier]: rolls four Fate dice, displaying both the dice rolled and the sum. If both character and skill are specified (character may be selected and then used implicitly), use the appropriate skill modifier from that character. If only modifier is specified (denoted by either + or - followed by an integer), add the modifier to the resulting sum. If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
 
@@ -74,6 +74,8 @@ attack {character} {skill} [modifier] ({difficulty} | {character} {skill} {modif
 * Stylish Success!: $Character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. $Character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
 
 reroll: rolls the Fate dice again, using the same options as the last call to roll (or any of overcome/advantage/attack). ??Rerolling on attack /defense is hard??
+
+# Gameplay information
 
 aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
 
