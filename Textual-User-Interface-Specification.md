@@ -12,11 +12,7 @@ help [category]: Pulls up the help. Displays general information about the bot, 
 
 rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead.
 
-api-key {value}: Adds an appropriate API key to local storage for managing Google Sheets. 
-
 # Data management
-
-link {destination}: sets a root directory for a remote copy of this data.
 
 All data management commands have the same substructure of options. {data} arguments may be any of:
 
@@ -44,12 +40,17 @@ deselect [data]: Clears all selections. Setting a [data] field clears only the s
 
 {data} edit {object} [field] [value]: Interactively edit the fields of the specified object, sanity checking inputs. Setting the field argument pulls up the interactive editor for that field alone. Setting the value argument as well directly sets that field's value.
 
+# Synchronization
 
-[data] link [object] [destination]: Updates the destination (a local file or Google Sheets) whenever the specified object is changed. If an inexact destination is given, searches for an existing file of the appropriate name, and then creates a new one if none is found.
+link {location}: Creates or modifies the location to look for and update non-local copies of the gameplay data. This may be either a local path or a link to a Google Drive folder, provided an appropriate api-key is given. Selected objects are not passed implicitly into this function.
 
-[data] pull [object]: Pulls local state from remote source of truth for the specified object. [data] pull does so for all objects of the [data] class, pull does so for all objects in the remote directory.
+api-key {value}: Adds an appropriate API key to local storage for managing Google Sheets. 
 
-[data] push [object]: Pushes local state to remote backup for the specified object. [data] push does so for all objects of the [data] class, push does so for all objects in the local storage.
+pull [location]: Pulls all gameplay information from a remote source, overwriting everything that currently exists. If location is specified, it is used instead of the current link.
+
+push [location]: Pushes all gameplay information to a remote source, overwriting everything that currently exists. If location is specified, it is used instead of the current link.
+
+clear: Clears all local gameplay data. Used for creating independent sessions of gameplay or hiding your tracks. Requires a confirmation prompt. Be sure to back-up your data using the link and push commands first!
 
 # Gameplay
 
