@@ -56,3 +56,5 @@ roll [character] [skill] [modifier]: rolls four Fate dice, displaying both the d
 reroll: rolls the Fate dice again, using the same options as the last call to roll.
 
 aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
+
+points {character} {modifier}: modifies the given player's Fate points by the specified amount. 
