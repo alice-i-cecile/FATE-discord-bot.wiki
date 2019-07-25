@@ -6,9 +6,9 @@ In this help file, we use the following conventions:
 
 plain text: the literal exact command that you type into Discord chat after telling the bot that you want its attention using one of the entry points. Spaces and case matter.
 
-{}: required argument whose name may vary. Required arguments may be bypassed using the select command.
+{}: a required argument. Required arguments that describe what a command is operating on may be bypassed using the select command.
 
-[]: optional argument that may be omitted
+[]: an optional argument that may be omitted.
 
 The most basic set of commands you'll want to use are:
 
