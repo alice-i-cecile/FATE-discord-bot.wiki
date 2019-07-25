@@ -10,6 +10,8 @@
 
 help: Pulls up the help. Displays general information about the bot, followed by a complete list of commands.
 
+rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead.
+
 api-key {value}: Adds an appropriate API key to local storage for managing Google Sheets. 
 
 # Data management
@@ -57,4 +59,14 @@ reroll: rolls the Fate dice again, using the same options as the last call to ro
 
 aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
 
-points {character} {modifier}: modifies the given player's Fate points by the specified amount. 
+points {character} [modifier]: Displays the given character's Fate points. If modifier is specified, adjusts the given player's Fate points by the specified amount and displays the new amount. 
+
+refresh {character} [modifier]: Displays the given character's refresh points. If modifier is specified, adjusts the given player's Fate points by the specified amount and displays the new amount.
+
+stunts {character}: Displays the given characters stunts, along with their associated costs.
+
+??stress {character} {type}:?? Adds a stress of the specified type (mental or physical) to the given character. If they are at their stress limit, prompt for a consequence instead.
+
+??consequence {character} [value]:?? Interactively adds a consequence to the given character. If the value argument is given, set a consequence to that value directly.
+
+??scene end??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). OTHER EFFECTS.
