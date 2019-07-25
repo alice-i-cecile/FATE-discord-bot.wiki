@@ -92,6 +92,8 @@ attack {type} {character} {skill} [modifier] ({difficulty} | {character} {skill}
 * Success: $character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
 * Stylish Success!: $character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. $character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
 
+recover {character} {skill} [modifier] {target_character} {consequence level}: Attempts to start the recovery from a consequence. This requires an Overcome action of the appropriate skill and an appropriate setting. A Mild/Moderate/Severe consequence requires a result of +2/+4/+6 to overcome. The difficulty increases by a further +2 if the character performing the action is the same as the one receiving the treatment. A treated consequence is marked as in recovery, and is removed at the start of the next phase of the appropriate scale.
+
 move {character} {zone}: Move the selected character to the designated zone. Warns if the current and target zone aren't connected.
 
 Interactively adds a consequence to the given character. If the value argument is given, set a consequence to that value directly.
@@ -116,16 +118,16 @@ consequences {character}[??]: Displays the current consequences and their levels
 
 ?? challenge ??:
 
-?? contest ??:
+?? contest {characters...}??:
 
 ?? conflict {characters...} ??:
 
 ?? zones ??: Displays or modifies the current zones of the conflict.
 
-??scene??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts and free Invokes expire. Mild consequences are resolved if they're in healing. OTHER EFFECTS.
+?? scene ??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts and free Invokes expire. Mild consequences are resolved if they're in healing. The current locations of all characters are reset. OTHER EFFECTS.
 
-??session??: Fate points reset to each players Refresh. Moderate consequences are resolved if they're in healing. The scene implicitly ends. OTHER EFFECTS.
+?? session ??: Fate points reset to each players Refresh. Moderate consequences are resolved if they're in healing. The scene implicitly ends. OTHER EFFECTS.
 
-??scenario??: Severe consequences are resolved if they're in healing. OTHER EFFECTS.
+?? scenario ??: Severe consequences are resolved if they're in healing. OTHER EFFECTS.
 
 ?? milestone ??: Add a refresh point to each character. Extreme consequences may be modified.
