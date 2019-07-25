@@ -10,7 +10,7 @@ In this help file, we use the following conventions:
 
 The most basic set of commands you'll want to use are:
 
-@{bot-name} / FATE / fate: the all-purpose entry point(s) into this bot. All other commands are prefixed by this. When called naked, or a misspecified command is sent, pulls up FATE help. If we wanted to bring up this help interface again for example, we'd simply type "fate help" into our Discord chat in a channel I have access to and I'll pop right up!
+@{bot-name} / FATE / fate: the all-purpose entry point(s) into this bot. All other commands are prefixed by this. When called without a valid command, pulls up FATE help to correct your confusion. For example, if you wanted to look at an introduction to the rules of FATE Core, you'd simply type "fate rules" into your Discord chat in a channel I have access to and I'll pop right up to explain!
 
 help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: data, sync, gameplay, info and management.
 
