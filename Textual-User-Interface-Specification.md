@@ -87,4 +87,6 @@ stunts {character}: Displays the given characters stunts, along with their assoc
 
 ??consequence {character} [value]:?? Interactively adds a consequence to the given character. If the value argument is given, set a consequence to that value directly.
 
-??scene end??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). OTHER EFFECTS.
+??scene end??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts expire. OTHER EFFECTS.
+
+??session end?? Fate points reset to each players Refresh. The scene implicitly ends. OTHER EFFECTS.
