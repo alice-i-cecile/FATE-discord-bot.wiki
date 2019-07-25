@@ -99,6 +99,12 @@ stunts {character}: Displays the given characters stunts, along with their assoc
 
 ?? conflict {characters...} ??:
 
-??scene end??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts expire. OTHER EFFECTS.
+?? zones ??: Displays or modifies the current zones of the conflict.
 
-??session end?? Fate points reset to each players Refresh. The scene implicitly ends. OTHER EFFECTS.
+??scene??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts expire. Mild consequences are resolved if they're in healing. OTHER EFFECTS.
+
+??session??: Fate points reset to each players Refresh. Moderate consequences are resolved if they're in healing. The scene implicitly ends. OTHER EFFECTS.
+
+??scenario??: Severe consequences are resolved if they're in healing. OTHER EFFECTS.
+
+?? milestone ??: Add a refresh point to each character. Extreme consequences may be modified.
