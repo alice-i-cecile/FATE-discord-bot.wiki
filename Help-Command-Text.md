@@ -86,7 +86,7 @@ advantage {character} {skill} [modifier] {difficulty}: As with roll, except used
 * Success: $character creates an advantage. Create a new situation aspect on either a character or the scene that $character can use once for free.
 * Stylish Success!: $Character succeeds in style, creating a massive advantage. Create a new situation aspect on either a character or the scene that $character can use twice for free.
 
-attack {physical|mental} {character} {skill} [modifier] ({difficulty} | {character} {skill} {modifier}): As with roll, except used specifically for an Attack action. The final result is compared to the difficulty, and the following outcomes are shown:
+attack {type} {character} {skill} [modifier] ({difficulty} | {character} {skill} [modifier]): As with roll, except used specifically for an Attack action. The final result is compared to the difficulty, and the following outcomes are shown:
 * Fail: $character's attack fails to have any effect.
 * Tie: $character's attack, glances off, but they gain a boost.
 * Success: $character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
@@ -98,19 +98,19 @@ Interactively adds a consequence to the given character. If the value argument i
 
 # Information
 
-aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
+aspects [object]: pulls up all aspects of the currently selected game, scene and character. If the object name is provided, pulls up the aspects of that object instead.
 
-points {character} [modifier]: Displays the given character's Fate points. If modifier is specified, adjusts the given player's Fate points by the specified amount and displays the new amount. 
+points {character} [modifier]: Displays the given character's available Fate points. If modifier is specified, adjusts the given player's Fate points by the specified amount and displays the new amount. 
 
 refresh {character} [modifier]: Displays the given character's refresh points. If modifier is specified, adjusts the given player's Fate points by the specified amount and displays the new amount.
 
-boosts {character}: Displays the current number of available boosts.
+boosts {character} [modifier]: Displays the current number of available boosts. If modifier is specified, adjusts the given player's boosts by the specified amount and displays the new amount.
 
-stunts {character}: Displays the given characters stunts, along with their associated costs.
+stunts {character} [??]: Displays the given characters stunts, along with their associated costs. ??
 
-stresses {character}: Display the current and available stress levels of the specified character.
+stress {character}[??]: Display the current and available stress levels of the specified character. ??
 
-consequences {character}: Displays the current consequences and their levels of the specified character.
+consequences {character}[??]: Displays the current consequences and their levels of the specified character. ??
 
 # Management
 
