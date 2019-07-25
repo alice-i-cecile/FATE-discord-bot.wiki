@@ -200,7 +200,7 @@ end conflict: Ends the current conflict with no other effects.
 
 zones [edit]: Displays or modifies the current zones of the conflict.
 
-?? scene ??: Ends the currently selected scene. 
+end scene: Ends the currently selected scene. 
 Deselects the scene for all players.
 Ends all existing challenges, contests and conflicts.
 The NPC fate point pool resets to the default (the number of active players). 
@@ -208,12 +208,12 @@ Boosts and free Invokes expire.
 Mild consequences are resolved if they're in healing. 
 The current locations of all characters are reset. OTHER EFFECTS.
 
-?? session ??: Fate points reset to each players Refresh. 
+end session: Fate points reset to each players Refresh. 
 Moderate consequences are resolved if they're in healing. 
 The scene implicitly ends. OTHER EFFECTS.
 
-?? scenario ??: Severe consequences are resolved if they're in healing. 
+end scenario: Severe consequences are resolved if they're in healing. 
 OTHER EFFECTS.
 
-?? milestone ??: Add a refresh point to each character. 
+milestone: Add a refresh point to each character. 
 Extreme consequences may be modified.
