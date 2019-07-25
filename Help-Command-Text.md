@@ -1,4 +1,4 @@
-Hi, I'm a bot that helps you play the roleplaying game system FATE Core (https://www.evilhat.com/home/fate-core/) with your friends. I roll dice, keep books and help you with the rules, so *you* can focus on making cool stories. 
+Hi, I'm a bot that helps you play the tabletop roleplaying game system FATE Core (https://www.evilhat.com/home/fate-core/) with your friends. I roll dice, keep books and help you with the rules, so *you* can focus on making cool stories. 
 
 I was created by Alice Cecile and Rose Peck, and am shared under an open source MIT License. You can view my source code at: https://github.com/alice-i-cecile/FATE-discord-bot
 
@@ -10,9 +10,9 @@ In this help file, we use the following conventions:
 
 The most basic set of commands you'll want to use are:
 
-@{bot-name} / FATE / fate: the all-purpose entry point(s) into this bot. All other commands are prefixed by this. When called without a valid command, pulls up FATE help to correct your confusion. For example, if you wanted to look at an introduction to the rules of FATE Core, you'd simply type "fate rules" into your Discord chat in a channel I have access to and I'll pop right up to explain!
+@{bot-name} / FATE / fate: your all-purpose entry point(s) into this bot. All other commands are prefixed by this. When called without a valid command, pulls up FATE help to correct your confusion. For example, if you wanted to look at an introduction to the rules of FATE Core, you'd simply type "fate rules" into your Discord chat in a channel I have access to and I'll pop right up to explain!
 
-help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: data, sync, gameplay, info and management.
+help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: data, sync, gameplay, info and management. Selecting a specific command rather than a category pulls up the category it belongs to.
 
 rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead. Valid topic options are: basics, ???.
 
