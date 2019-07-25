@@ -1,0 +1,55 @@
+{}: required argument whose name may vary. Required arguments may be bypassed using the select command.
+[]: optional argument
+
+# Base functionality
+
+@{bot-name} / FATE / fate: general entry point into this API. All other commands are prefixed by this. When called naked, or a misspecified command is sent, pulls up FATE help.
+
+# Utility functions
+
+help: Pulls up the help. Displays general information about the bot, followed by a complete list of commands.
+
+api-key {value}: Adds an appropriate API key to local storage for managing Google Sheets. 
+
+# Data management
+
+link {destination}: sets a root directory for a remote copy of this data.
+
+All data management commands have the same substructure of options. {data} arguments may be any of:
+
+game: Access point for managing games.
+
+scene: Access point for managing scenes.
+
+character: Access point for managing characters.
+
+{data} list: Lists all existing instances of the specified data type.
+
+{data} new {object}: Creates a new instance of the specified data type with the name given by the object argument. The -s flag also selects the newly created object. Only one object of a type with an exactly matching name may exist.
+
+{data} select {object}: Future commands from the player who used this command implicitly operate on the selected object. Only one object of a given data type can be selected. The most recently selected object of any data type is used if no data command is given when required.
+
+deselect [data]: Clears all selections. Setting a [data] field clears only the specified data type.
+
+{data} delete {object}: Deletes the specified object.
+
+{data} populate {object}: Interactively populates the required fields for the specified object.
+
+{data} show {object} [field]: Displays all fields and values of the specified object. Setting the [field] argument displays only that field. 
+
+[data] fields [object]: Lists the existing fields of the object.
+
+{data} edit {object} [field] [value]: Interactively edit the fields of the specified object, sanity checking inputs. Setting the field argument pulls up the interactive editor for that field alone. Setting the value argument as well directly sets that field's value.
+
+
+[data] link [object] [destination]: Updates the destination (a local file or Google Sheets) whenever the specified object is changed. If an inexact destination is given, searches for an existing file of the appropriate name, and then creates a new one if none is found.
+
+[data] pull [object]: Pulls local state from remote source of truth for the specified object. [data] pull does so for all objects of the [data] class, pull does so for all objects in the remote directory.
+
+[data] push [object]: Pushes local state to remote backup for the specified object. [data] push does so for all objects of the [data] class, push does so for all objects in the local storage.
+
+# Gameplay
+
+roll [character] [skill] [modifier]: rolls four Fate dice, displaying both the dice rolled and the sum. If both character and skill are specified (character may be selected and then used implicitly), use the appropriate skill modifier from that character. If only modifier is specified (denoted by either + or - followed by an integer), add the modifier to the resulting sum. If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
+
+reroll: rolls the Fate dice again, using the same options as the last call to roll.
