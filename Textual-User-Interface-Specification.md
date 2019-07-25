@@ -26,7 +26,7 @@ character: Access point for managing characters.
 
 {data} list: Lists all existing instances of the specified data type.
 
-{data} new {object}: Creates a new instance of the specified data type with the name given by the object argument. The -s flag also selects the newly created object. Only one object of a type with an exactly matching name may exist.
+{data} new {object}: Creates a new instance of the specified data type with the name given by the object argument. The -s flag also selects the newly created object. Only one object of any type with an exactly matching name may exist.
 
 {data} select {object}: Future commands from the player who used this command implicitly operate on the selected object. Only one object of a given data type can be selected. The most recently selected object of any data type is used if no data command is given when required.
 
@@ -54,3 +54,5 @@ deselect [data]: Clears all selections. Setting a [data] field clears only the s
 roll [character] [skill] [modifier]: rolls four Fate dice, displaying both the dice rolled and the sum. If both character and skill are specified (character may be selected and then used implicitly), use the appropriate skill modifier from that character. If only modifier is specified (denoted by either + or - followed by an integer), add the modifier to the resulting sum. If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
 
 reroll: rolls the Fate dice again, using the same options as the last call to roll.
+
+aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
