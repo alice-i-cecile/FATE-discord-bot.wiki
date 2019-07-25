@@ -58,6 +58,8 @@ Only one object of a given data type can be selected, and new selections overwri
 
 deselect [data]: Clears all selections. Setting a [data] field clears only the specified data type.
 
+copy {object} {new_name}: An exact copy of the object is created with a new name.
+
 delete {object}: Deletes the specified object.
 
 populate {object}: Interactively populates the required fields for the specified object according to the rules of FATE Core.
@@ -124,6 +126,8 @@ attack {character} {skill} [modifier] ({difficulty} | {character} {skill} [modif
 * Success: $character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
 * Stylish Success!: $character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. $character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
 
+?? full-defense {character} ??: Make all defend options this round with a +2 bonus.
+
 recover {character} {skill} [modifier] {target_character} {consequence level}: Attempts to start the recovery from a consequence. 
 This requires an Overcome action of the appropriate skill and an appropriate setting. A Mild/Moderate/Severe consequence requires a result of +2/+4/+6 to overcome. 
 The difficulty increases by a further +2 if the character performing the action is the same as the one receiving the treatment. 
@@ -155,15 +159,50 @@ consequences {character}[??]: Displays the current consequences and their levels
 
 # Management
 
-?? challenge ??:
+create challenge: An interactive prompt to create a challenge is opened. 
+A series of skill tests that must be Overcome are specified, along with their difficulty. 
+Then, each skill test is run in sequence, selecting which character is used at each step. 
+Finally, the overall results are shown.
 
-?? contest {characters...}??:
+end challenge: Ends the current challenge with no other effects.
 
-?? conflict {characters...} ??:
+create contest: An interactive prompt to create a contest is opened. 
+First, the characters in the contest are specified. 
+Then, any situation aspects specific to the contest are created. 
+Next, the available skills are selected. 
+?? Then, the opposition rules (direct competition, passive opposition, active opposition) are chosen. ?? 
 
-?? zones ??: Displays or modifies the current zones of the conflict.
+Finally, the contest is run, proceeding in a series of exchanges.
+During each exchange, each character may first attempt to Create an Advantage as per normal, except that if they fail they forfeit their attempt at competing during that exchange.
+Next, each character who can performs an Overcome action to compete in the exchange. 
+The character with the highest score for that round wins a Victory, earning two instead if they were the only character to Succeed with Style.
+A tie awards no Victory, but results in an unexpected twist and a new situation aspect is created.
+
+The first character to three victory wins, ending the contest.
+
+end contest: Ends the current contest with no other effects.
+
+create conflict: An interactive prompt to create a conflict is opened. 
+First, the characters in the conflict are specified. 
+Then, any situation aspects specific to the conflict are created.
+Next, the conflict type is set (physical or mental) and turn order is decided according to the highest Notice.Athletics .Physique for a physical conflict or Empathy.Rapport.Will.
+Then, the player is prompted to create zones and place characters in them.
+
+Finally, a series of exchanges occur, with each player acting once per exchange according to their turn order.
+
+The conflict automatically ends when only one character remains.
+
+lose conflict {character}: The specified character is removed from the conflict by being defeated.
+
+forfeit conflict {character}: Forfeits the current conflict for the specified character, removing them from the conflict. They each gain one Fate point, plus one for each consequence suffered.
+
+end conflict: Ends the current conflict with no other effects.
+
+zones [edit]: Displays or modifies the current zones of the conflict.
 
 ?? scene ??: Ends the currently selected scene. 
+Deselects the scene for all players.
+Ends all existing challenges, contests and conflicts.
 The NPC fate point pool resets to the default (the number of active players). 
 Boosts and free Invokes expire. 
 Mild consequences are resolved if they're in healing. 
