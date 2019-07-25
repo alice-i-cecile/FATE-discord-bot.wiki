@@ -55,7 +55,25 @@ deselect [data]: Clears all selections. Setting a [data] field clears only the s
 
 roll [character] [skill] [modifier]: rolls four Fate dice, displaying both the dice rolled and the sum. If both character and skill are specified (character may be selected and then used implicitly), use the appropriate skill modifier from that character. If only modifier is specified (denoted by either + or - followed by an integer), add the modifier to the resulting sum. If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
 
-reroll: rolls the Fate dice again, using the same options as the last call to roll.
+overcome {character} {skill} [modifier] {difficulty}: As with roll, except used specifically for an Overcome action. The final result is compared to the difficulty, and the following outcomes are shown:
+* Fail: $character fails to overcome the obstacle, or at their opposition's discretion, achieves their goal with a serious cost.
+* Tie: $character overcomes the obstacle with a minor cost.
+* Success: $character overcomes the obstacle without cost.
+* Stylish Success!: $Character succeeds in style, overcoming the obstacle and gaining a boost.
+
+advantage {character} {skill} [modifier] {difficulty}: As with roll, except used specifically for a Create an Advantage action. The final result is compared to the difficulty, and the following outcomes are shown:
+* Fail: $character fails to create an advantage, or at their opposition's discretion, creates a situation aspect that your opponent can take advantage of for free.
+* Tie: $character creates a temporary advantage, gaining a boost.
+* Success: $character creates an advantage. Create a new situation aspect on either a character or the scene that $character can use once for free.
+* Stylish Success!: $Character succeeds in style, creating a massive advantage. Create a new situation aspect on either a character or the scene that $character can use twice for free.
+
+attack {character} {skill} [modifier] ({difficulty} | {character} {skill} {modifier}): As with roll, except used specifically for an Attack action. The final result is compared to the difficulty, and the following outcomes are shown:
+* Fail: $character's attack fails to have any effect.
+* Tie: $character's attack, glances off, but they gain a boost.
+* Success: $character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
+* Stylish Success!: $Character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. $Character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
+
+reroll: rolls the Fate dice again, using the same options as the last call to roll (or any of overcome/advantage/attack). ??Rerolling on attack /defense is hard??
 
 aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
 
