@@ -8,7 +8,7 @@
 
 # Utility functions
 
-help: Pulls up the help. Displays general information about the bot, followed by a complete list of commands.
+help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: utility, data, gameplay, info and management.
 
 rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead.
 
@@ -51,7 +51,13 @@ deselect [data]: Clears all selections. Setting a [data] field clears only the s
 
 [data] push [object]: Pushes local state to remote backup for the specified object. [data] push does so for all objects of the [data] class, push does so for all objects in the local storage.
 
-# Actions
+# Gameplay
+
+invoke {character} {aspect}: Applies an Invoke bonus to the next roll made by that character, consuming a Fate point. If a free invoke is available for the specified character-aspect combination, it is used up first. Invoke bonuses allow the character to choose to either add +2 to their die roll, or reroll all dice once, after the roll results are seen.
+
+boost {character}: Applies an Invoke bonus to the next roll made by that character, consuming a boost. Invoke bonuses allow the character to choose to either add +2 to their die roll, or reroll all dice once, after the roll results are seen.
+
+compel {character} {aspect}: Compels the selected character, granting a Fate point if accepted. If rejected, no effect occurs but the character loses a Fate point. The exact details of the consequences: automatic failure, unforeseen complications, a restricted course of action, are proposed by the GM.
 
 roll [character] [skill] [modifier]: rolls four Fate dice, displaying both the dice rolled and the sum. If both character and skill are specified (character may be selected and then used implicitly), use the appropriate skill modifier from that character. If only modifier is specified (denoted by either + or - followed by an integer), add the modifier to the resulting sum. If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
 
@@ -73,11 +79,11 @@ attack {physical|mental} {character} {skill} [modifier] ({difficulty} | {charact
 * Success: $character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
 * Stylish Success!: $Character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. $Character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
 
-reroll: rolls the Fate dice again, using the same options as the last call to roll (or any of overcome/advantage/attack). ??Rerolling on attack /defense is hard??
-
 move {character} {zone}: Move the selected character to the designated zone. Warns if the current and target zone aren't connected.
 
-# Gameplay information
+Interactively adds a consequence to the given character. If the value argument is given, set a consequence to that value directly.
+
+# Information
 
 aspects {game} {scene} {character}: pulls up all aspects of the selected game, scene and character.
 
@@ -85,15 +91,15 @@ points {character} [modifier]: Displays the given character's Fate points. If mo
 
 refresh {character} [modifier]: Displays the given character's refresh points. If modifier is specified, adjusts the given player's Fate points by the specified amount and displays the new amount.
 
-boosts {character}:
+boosts {character}: Displays the current number of available boosts.
 
 stunts {character}: Displays the given characters stunts, along with their associated costs.
 
-??stress {character} {type}:?? Adds a stress of the specified type (mental or physical) to the given character. If they are at their stress limit, prompt for a consequence instead.
+stresses {character}: Display the current and available stress levels of the specified character.
 
-??consequence {character} [value]:?? Interactively adds a consequence to the given character. If the value argument is given, set a consequence to that value directly.
+consequences {character}: Displays the current consequences and their levels of the specified character.
 
-# Scene management
+# Management
 
 ?? challenge ??:
 
@@ -103,7 +109,7 @@ stunts {character}: Displays the given characters stunts, along with their assoc
 
 ?? zones ??: Displays or modifies the current zones of the conflict.
 
-??scene??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts expire. Mild consequences are resolved if they're in healing. OTHER EFFECTS.
+??scene??: Ends the currently selected scene. The NPC fate point pool resets to the default (the number of active players). Boosts and free Invokes expire. Mild consequences are resolved if they're in healing. OTHER EFFECTS.
 
 ??session??: Fate points reset to each players Refresh. Moderate consequences are resolved if they're in healing. The scene implicitly ends. OTHER EFFECTS.
 
