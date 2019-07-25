@@ -4,6 +4,8 @@ I was created by Alice Cecile and Rose Peck, and am shared under an open source 
 
 In this help file, we use the following conventions:
 
+plain text: the literal exact command that you type into Discord chat after telling the bot that you want its attention using one of the entry points. Spaces and case matter.
+
 {}: required argument whose name may vary. Required arguments may be bypassed using the select command.
 
 []: optional argument that may be omitted
@@ -15,6 +17,10 @@ The most basic set of commands you'll want to use are:
 help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: data, sync, gameplay, info and management. Selecting a specific command rather than a category pulls up the category it belongs to.
 
 rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead. Valid topic options are: basics, ???.
+
+undo: Undoes the last command other than help or rules.
+
+redo: Redoes the last command other than help or rules.
 
 In order to get started, read the help on data management using "fate help data", and then create a new game and characters before placing them in a scene :)
 
