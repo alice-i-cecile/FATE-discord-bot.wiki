@@ -1,16 +1,22 @@
+Hi, I'm a bot that helps you play the roleplaying game system FATE Core (https://www.evilhat.com/home/fate-core/) with your friends. I roll dice, keep books and help you with the rules, so *you* can focus on making cool stories. 
+
+I was created by Alice Cecile and Rose Peck, and am shared under an open source MIT License. You can view my source code at: https://github.com/alice-i-cecile/FATE-discord-bot
+
+In this help file, we use the following conventions:
+
 {}: required argument whose name may vary. Required arguments may be bypassed using the select command.
 
 []: optional argument
 
-# Base functionality
+The most basic set of commands you'll want to use are:
 
-@{bot-name} / FATE / fate: general entry point into this API. All other commands are prefixed by this. When called naked, or a misspecified command is sent, pulls up FATE help.
+@{bot-name} / FATE / fate: the all-purpose entry point(s) into this bot. All other commands are prefixed by this. When called naked, or a misspecified command is sent, pulls up FATE help. If we wanted to bring up this help interface again for example, we'd simply type "fate help" into our Discord chat in a channel I have access to and I'll pop right up!
 
-# Utility functions
+help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: data, sync, gameplay, info and management.
 
-help [category]: Pulls up the help. Displays general information about the bot, followed by a complete list of commands. Valid category options are: utility, data, gameplay, info and management.
+rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead. Valid topic options are: basics, ???.
 
-rules [topic]: Pulls up information on the basics of the FATE Core TTRPG system. If [topic] is specified, pulls up specialized topic information instead.
+In order to get started, read the help on data management using "fate help data", and then create a new game and characters before placing them in a scene :)
 
 # Data management
 
@@ -24,7 +30,7 @@ character: Access point for managing characters.
 
 {data} list: Lists all existing instances of the specified data type.
 
-{data} new {object}: Creates a new instance of the specified data type with the name given by the object argument. The -s flag also selects the newly created object. Only one object of any type with an exactly matching name may exist.
+{data} new {object}: Creates a new instance of the specified data type with the name given by the object argument. The -s flag also selects the newly created object. Only one object of any type with an exactly matching name may exist. A prompt to populate the new object will automatically follow, which can be bypassed using either the -y or -n flag.
 
 {data} select {object}: Future commands from the player who used this command implicitly operate on the selected object. Only one object of a given data type can be selected. The most recently selected object of any data type is used if no data command is given when required.
 
@@ -32,7 +38,7 @@ deselect [data]: Clears all selections. Setting a [data] field clears only the s
 
 {data} delete {object}: Deletes the specified object.
 
-{data} populate {object}: Interactively populates the required fields for the specified object.
+{data} populate {object}: Interactively populates the required fields for the specified object according to the rules of FATE Core.
 
 {data} show {object} [field]: Displays all fields and values of the specified object. Setting the [field] argument displays only that field. 
 
