@@ -160,14 +160,16 @@ If modifier is specified, adjusts the given player's boosts by the specified amo
 
 # Management
 
-**create challenge**: An interactive prompt to create a challenge is opened. 
+**create challenge** [scene]: An interactive prompt to create a challenge is opened. 
+If scene is not specified, you will be prompted to create a new one.
 A series of skill tests that must be Overcome are specified, along with their difficulty. 
 Then, each skill test is run in sequence, selecting which character is used at each step. 
 Finally, the overall results are shown.
 
 **end challenge**: Ends the current challenge with no other effects.
 
-**create contest**: An interactive prompt to create a contest is opened. 
+**create contest**: An interactive prompt to create a contest is opened.
+If scene is not specified, you will be prompted to create a new one.
 First, the characters in the contest are specified. 
 Then, any situation aspects specific to the contest are created. 
 Next, the available skills are selected. 
@@ -183,7 +185,8 @@ The first character to three victory wins, ending the contest.
 
 **end contest**: Ends the current contest with no other effects.
 
-**create conflict**: An interactive prompt to create a conflict is opened. 
+**create conflict**: An interactive prompt to create a conflict is opened.
+If scene is not specified, you will be prompted to create a new one.
 First, the characters in the conflict are specified. 
 Then, any situation aspects specific to the conflict are created.
 Next, the conflict type is set (physical or mental) and turn order is decided according to the highest Notice.Athletics .Physique for a physical conflict or Empathy.Rapport.Will.
