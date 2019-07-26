@@ -9,7 +9,8 @@ In this help file, we use the following conventions:
 plain text: the literal exact command that you type into Discord chat after telling the bot that you want its attention using one of the entry points. 
 Spaces and case matter.
 
-{}: a required argument. 
+{}: a required argument.
+The text here should be replaced by the name or value you're trying to use.
 Required arguments that describe what a command is operating on may be bypassed using the select command.
 
 []: an optional argument that may be omitted.
@@ -109,28 +110,28 @@ If only modifier is specified (denoted by either + or - followed by an integer),
 If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
 
 overcome {character} {skill} [modifier] {difficulty}: As with roll, except used specifically for an Overcome action. The final result is compared to the difficulty, and the following outcomes are shown:
-* Fail: $character fails to overcome the obstacle, or at their opposition's discretion, achieves their goal with a serious cost.
-* Tie: $character overcomes the obstacle with a minor cost.
-* Success: $character overcomes the obstacle without cost.
-* Stylish Success!: $character succeeds in style, overcoming the obstacle and gaining a boost.
+* Fail: character fails to overcome the obstacle, or at their opposition's discretion, achieves their goal with a serious cost.
+* Tie: character overcomes the obstacle with a minor cost.
+* Success: character overcomes the obstacle without cost.
+* Stylish Success!: character succeeds in style, overcoming the obstacle and gaining a boost.
 
 advantage {character} {skill} [modifier] {difficulty}: As with roll, except used specifically for a Create an Advantage action. The final result is compared to the difficulty, and the following outcomes are shown:
-* Fail: $character fails to create an advantage, or at their opposition's discretion, creates a situation aspect that your opponent can take advantage of for free.
-* Tie: $character creates a temporary advantage, gaining a boost.
-* Success: $character creates an advantage. Create a new situation aspect on either a character or the scene that $character can use once for free.
-* Stylish Success!: $character succeeds in style, creating a massive advantage. Create a new situation aspect on either a character or the scene that $character can use twice for free.
+* Fail: character fails to create an advantage, or at their opposition's discretion, creates a situation aspect that your opponent can take advantage of for free.
+* Tie: character creates a temporary advantage, gaining a boost.
+* Success: character creates an advantage. Create a new situation aspect on either a character or the scene that character can use once for free.
+* Stylish Success!: character succeeds in style, creating a massive advantage. Create a new situation aspect on either a character or the scene that character can use twice for free.
 
-attack {character} {skill} [modifier] ({difficulty} | {character} {skill} [modifier]) {type}: As with roll, except used specifically for an Attack action. The final result is compared to the difficulty, and the following outcomes are shown:
-* Fail: $character's attack fails to have any effect.
-* Tie: $character's attack, glances off, but they gain a boost.
-* Success: $character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
-* Stylish Success!: $character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. $character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
+attack {character} {skill} [modifier] ({difficulty} | {defending_character} {defending_skill} [defending_modifier]) {type}: As with roll, except used specifically for an Attack action. The final result is compared to the difficulty, and the following outcomes are shown:
+* Fail: character's attack fails to have any effect.
+* Tie: character's attack, glances off, but they gain a boost.
+* Success: character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
+* Stylish Success!: character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
 
-?? full-defense {character} ??: Make all defend options this round with a +2 bonus.
+full-defense {character}: All of this character's Defend actions are made with a +2 bonus until their next turn but no other actions can be taken. Usable only during a conflict. 
 
-recover {character} {skill} [modifier] {target_character} {consequence level}: Attempts to start the recovery from a consequence. 
+recover {character} {skill} [modifier] {target_character} {consequence level}: Attempts to start the recovery from a consequence.
 This requires an Overcome action of the appropriate skill and an appropriate setting. A Mild/Moderate/Severe consequence requires a result of +2/+4/+6 to overcome. 
-The difficulty increases by a further +2 if the character performing the action is the same as the one receiving the treatment. 
+The difficulty increases by a further +2 if the character performing the action is the same as the one receiving the treatment.
 A treated consequence is marked as in recovery, and is removed at the start of the next phase of the appropriate scale.
 
 move {character} {zone}: Move the selected character to the designated zone. Warns if the current and target zone aren't connected.
@@ -151,11 +152,11 @@ If modifier is specified, adjusts the given player's Fate points by the specifie
 boosts {character} [modifier]: Displays the current number of available boosts. 
 If modifier is specified, adjusts the given player's boosts by the specified amount and displays the new amount.
 
-stunts {character} [??]: Displays the given characters stunts, along with their associated costs. ??
+stunts {character}: Displays the given characters stunts, along with their associated costs. Use "edit character stunts" to change the stunts available.
 
-stress {character}[??]: Display the current and available stress levels of the specified character. ??
+stress {character}: Display the current and available stress levels of the specified character. Use "edit character stress" to add a consequence outside of the prompt provided when taking a hit.
 
-consequences {character}[??]: Displays the current consequences and their levels of the specified character. ??
+consequences {character}: Displays the current consequences and their levels of the specified character. Use "edit character consequences" to add a consequence outside of the prompt provided when taking a hit.
 
 # Management
 
