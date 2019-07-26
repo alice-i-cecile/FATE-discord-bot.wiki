@@ -6,7 +6,7 @@ You can view my source code at: https://github.com/alice-i-cecile/FATE-discord-b
 
 In this help file, we use the following conventions:
 
-plain text: the literal exact command that you type into Discord chat after telling the bot that you want its attention using one of the entry points. 
+**bolded text**: the literal exact command that you type into Discord chat after telling the bot that you want its attention using one of the entry points. 
 Spaces and case matter.
 
 {}: a required argument.
