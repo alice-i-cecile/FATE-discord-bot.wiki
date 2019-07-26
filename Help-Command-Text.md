@@ -34,7 +34,7 @@ If [topic] is specified, pulls up specialized topic information instead. Valid t
 
 **redo**: Redoes the last command other than help or rules.
 
-In order to get started, read the help on data management using "fate help data", and then create a new game and characters before placing them in a scene :)
+In order to get started, create a new game using "fate new game" and follow the prompts to create a new game and characters.
 
 # Data management
 
