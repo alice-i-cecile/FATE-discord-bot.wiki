@@ -135,9 +135,7 @@ This requires an Overcome action of the appropriate skill and an appropriate set
 The difficulty increases by a further +2 if the character performing the action is the same as the one receiving the treatment.
 A treated consequence is marked as in recovery, and is removed at the start of the next phase of the appropriate scale.
 
-**move** {character} {zone}: Move the selected character to the designated zone. Warns if the current and target zone aren't connected.
-
-Interactively adds a consequence to the given character. If the value argument is given, set a consequence to that value directly.
+**move** {character} {zone}: Move the selected character to the designated zone. Warns if the current and target zone aren't connected or if the character has already moved during the current exchange.
 
 # Information
 
