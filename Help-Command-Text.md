@@ -40,16 +40,16 @@ In order to get started, create a new game using "fate new game" and follow the 
 
 All data management commands may apply to objects of any data type. {data} arguments may be any of:
 
-* game: The overarching game which contains all relevant scenes and characters, in addition to the overarching facts about the universe and the basic rules and rule variants chosen for the setting.
+* **game**: The overarching game which contains all relevant scenes and characters, in addition to the overarching facts about the universe and the basic rules and rule variants chosen for the setting.
 
-* scene: The immediate, local setting.
+* **scene**: The immediate, local setting.
 
-* character: People who make up your game, whether they're controlled by the players or the GM. Your virtual character sheets.
+* **character**: People who make up your game, whether they're controlled by the players or the GM. Your virtual character sheets.
 
 **list** {game} [data]: Lists all existing objects in the specified game, prefixed by their data type. If the data argument is given, shows only instances of the specified data type. **list game** shows all available games.
 
 **new** {data} {object}: Creates a new instance of the specified data type with the name given by the object argument. 
-Only one object of any type with an exactly matching name may exist.
+The names of objects must be unique, no matter what type they are.
 The -s flag also selects the newly created object. 
 A prompt to populate the new object will automatically follow, which can be bypassed using either the -y or -n flag.
 
