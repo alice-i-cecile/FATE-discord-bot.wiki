@@ -1,47 +1,51 @@
 # Game
 
-Current_Issues:
+Current_Issues: List of strings
 
-Impending_Issues:
+Impending_Issues: List of strings
 
-Aspects:
+Aspects: Globally unique list of strings
 
-Skill_Cap:
+Skill_Cap: Small positive integer
 
-Character_Refresh:
+Character_Refresh: Small positive integer
 
-Character_Initial_Stunts:
+Character_Initial_Stunts: Small positive integer
 
-Stress_Tracks:
+Stress_Tracks: Unique list of strings
 
-Default_Stress_Boxes:
+Default_Stress_Boxes: Small positive integer
 
-Default_Consequence_Slots:
+Default_Consequence_Slots: Unique ascending list of small positive integers
 
-Skill_List:
+Skill_List: Unique list of strings
 
 # Scene
 
-Aspects:
+Aspects: Globally unique list of strings
 
 # Character
 
-Description:
+Description: String
 
-Aspects:
+Aspects: Globally unique list of strings
 
-Stunts:
+Skills: Dictionary with the associated Game's Skill_List as keys, and small positive integers as values
 
-Extras:
+Stunts: Table with column one as a unique string listing the name, column two as a small positive integer describing its refresh cost, column three as a small positive integer describing its activation cost in fate points and column four as a string with the stunt's description. 
 
-Fate points:
+Extras: List of strings
 
-Refresh:
+Fate points: Small positive integer
 
-Max_*_Stress:
+Refresh: Small positive integer
 
-Current_*_Stress:
+Max_*_Stress: Small strictly positive integer
 
-Consequence_Slots:
+Current_*_Stress: List of boolean values up to the maximum stress of the corresponding type
 
-Current_Consequences:
+Consequence_Slots: Unique ascending list of small positive integers
+
+Healing_Consequences: List of boolean values equal in size to Consequence_Slots. Each boolean defaults to False.
+
+Current_Consequences: List of strings equal in size to Consequence_Slots. Each string defaults to "".
