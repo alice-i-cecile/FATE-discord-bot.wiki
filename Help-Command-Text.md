@@ -111,22 +111,22 @@ If only modifier is specified (denoted by either + or - followed by an integer),
 If all optional fields are specified, combine the dice roll with the skill modifier with the special modifier to get the final outcome.
 
 **overcome** {character} {skill} [modifier] {difficulty}: As with roll, except used specifically for an Overcome action. The final result is compared to the difficulty, and the following outcomes are shown:
-* Fail: character fails to overcome the obstacle, or at their opposition's discretion, achieves their goal with a serious cost.
-* Tie: character overcomes the obstacle with a minor cost.
-* Success: character overcomes the obstacle without cost.
-* Stylish Success!: character succeeds in style, overcoming the obstacle and gaining a boost.
+* *Fail*: character fails to overcome the obstacle, or at their opposition's discretion, achieves their goal with a serious cost.
+* *Tie*: character overcomes the obstacle with a minor cost.
+* *Success*: character overcomes the obstacle without cost.
+* *Stylish Success!*: character succeeds in style, overcoming the obstacle and gaining a boost.
 
 **advantage** {character} {skill} [modifier] {difficulty}: As with roll, except used specifically for a Create an Advantage action. The final result is compared to the difficulty, and the following outcomes are shown:
-* Fail: character fails to create an advantage, or at their opposition's discretion, creates a situation aspect that your opponent can take advantage of for free.
-* Tie: character creates a temporary advantage, gaining a boost.
-* Success: character creates an advantage. Create a new situation aspect on either a character or the scene that character can use once for free.
-* Stylish Success!: character succeeds in style, creating a massive advantage. Create a new situation aspect on either a character or the scene that character can use twice for free.
+* *Fail*: character fails to create an advantage, or at their opposition's discretion, creates a situation aspect that your opponent can take advantage of for free.
+* *Tie*: character creates a temporary advantage, gaining a boost.
+* *Success*: character creates an advantage. Create a new situation aspect on either a character or the scene that character can use once for free.
+* *Stylish Success!*: character succeeds in style, creating a massive advantage. Create a new situation aspect on either a character or the scene that character can use twice for free.
 
 **attack** {character} {skill} [modifier] ({difficulty} | {defending_character} {defending_skill} [defending_modifier]) {type}: As with roll, except used specifically for an Attack action. The final result is compared to the difficulty, and the following outcomes are shown:
-* Fail: character's attack fails to have any effect.
-* Tie: character's attack, glances off, but they gain a boost.
-* Success: character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
-* Stylish Success!: character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
+* *Fail*: character's attack fails to have any effect.
+* *Tie*: character's attack, glances off, but they gain a boost.
+* *Success*: character lands a hit, causing damage to your target equal to the number of shifts the attack succeeded by. The target must immediately take stress or consequences or be removed from the conflict.
+* *Stylish Success!*: character lands a massive blow, causing damage to your target equal to the number of shifts the attack succeeded by. character may choose to reduce the damage by one in order to gain a boost. The target must immediately take stress or consequences or be removed from the conflict.
 
 **full-defense** {character}: All of this character's Defend actions are made with a +2 bonus until their next turn but no other actions can be taken. Usable only during a conflict. 
 
