@@ -12,13 +12,17 @@ Character_Refresh: Small positive integer
 
 Character_Initial_Stunts: Small positive integer
 
-Stress_Tracks: Unique list of strings
+Stress_Tracks: Set of strings
 
 Default_Stress_Boxes: Small positive integer
 
 Default_Consequence_Slots: Unique ascending list of small positive integers
 
-Skill_List: Unique list of strings
+Skill_List: Set of strings
+
+Iniatiative_Skills: Dictionary of lists which contain strings which match those found within Skill_List, the keys corresponding to Stress_Tracks.
+
+Stress_Skills: Dictionary of strings which match those found within Skill_List, the keys corresponding to Stress_Tracks.
 
 # Scene
 
