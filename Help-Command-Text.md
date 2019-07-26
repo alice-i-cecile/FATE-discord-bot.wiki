@@ -197,7 +197,7 @@ The conflict automatically ends when only one character remains.
 
 **forfeit conflict** {character}: Forfeits the current conflict for the specified character, removing them from the conflict. They each gain one Fate point, plus one for each consequence suffered.
 
-**end conflict**: Ends the current conflict with no other effects.
+**end conflict**: Ends the current conflict. All stress is reset.
 
 **zones**: Displays the current zones of the conflict. If the -e flag is used, pulls up the interactive zone editor to create, destroy and modify zones and connections.
 
