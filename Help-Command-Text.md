@@ -64,7 +64,7 @@ Only one object of a given data type can be selected, and new selections overwri
 
 **delete** {object}: Deletes the specified object. Deleting a game will delete all other objects associated with it. Always requires a prompt.
 
-**populate** {object}: Interactively populates the required fields for the specified object according to the rules of FATE Core.
+**populate** {object}: Interactively populates the required fields for the specified object, filling them according to the rules of FATE.
 
 **show** {object} [field]: Displays all fields and values of the specified object. Setting the [field] argument displays only that field.
 
