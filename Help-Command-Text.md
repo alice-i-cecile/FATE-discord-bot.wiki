@@ -192,7 +192,7 @@ The scene will be selected for each character involved.
 First, the characters in the conflict are specified. 
 Then, any situation aspects specific to the conflict are created.
 Next, the conflict type is set and turn order is decided according to the relative ordering of the appropriate skills.
-Use **show $game Initiative_Skills** to check what skills are used to decide this in your game.
+Use "show $game Initiative_Skills" to check what skills are used to decide this in your game.
 Then, the player is prompted to create zones and place characters in them.
 
 Finally, a series of exchanges occur, with each player acting once per exchange according to their turn order.
