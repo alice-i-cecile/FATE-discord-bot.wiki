@@ -98,11 +98,18 @@ Enter another character aspect, or say "done" to finish.
 
 > %s
 
-What skills does this character have?
+Would you like to set skills interactively or directly?
+
+> [interactive/direct]
 
 What bonus is applied for $skill?
 
 > %d
+
+Please enter a skill name, followed by a number indicating the modifier. Unmentioned skills default to +0. Say "done" to finish.
+
+> %skill %d
+
 
 Stunts next.
 
