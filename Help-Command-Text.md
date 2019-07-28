@@ -223,4 +223,5 @@ The scene implicitly ends. OTHER EFFECTS.
 OTHER EFFECTS.
 
 **milestone**: Add a refresh point to each character (and the default total for new characters).
-Extreme consequences may be modified.
+Add +1 to one of each character's skills of their choice, and increase the game's skill cap by one.
+Extreme consequences may be modified if they are in healing.
