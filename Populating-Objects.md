@@ -52,16 +52,68 @@ For $Stress_Track, please enter the skill which increases resilience.
 
 ## Worldbuilding
 
-Now, let's start fleshing out your world.
+Now, let's start fleshing out your world. First, describe any current issues in the world. These will be able to be invoked as aspects.
+
+Enter a current issue, or say "done" to finish.
+
+> %s
+
+Next, decide if there are any impending issues which will become a problem, but aren't yet.
+
+Enter an impending issue, or say "done" to finish.
+
+> %s
+
+You're all done! You can select this game with "**select $game**" and then start creating characters with "**new character** {name}"
 
 # Scene
 
 Populating the scene $scene. Please enter a situation aspect that describes an element of the scene that could be invoked.
 
-> ...
+> %s
 
-Would you like to add another situation aspect?
+Enter another situation aspect, or say "done" to finish.
 
 > [y/n]
 
 # Character
+Populating a new character $character. Is this a player character, or is it an NPC who will controlled by the Game Master?
+
+> [PC/NPC]
+
+% NPC jumps straight into quick creation.
+ 
+Would you like to use the story-driven character creation, or the quick one?
+
+> [story-driven/quick]
+
+## Story-driven
+
+## Quick
+Let's get this done quickly!
+
+What aspects does this character have?
+
+Enter another character aspect, or say "done" to finish.
+
+> %s
+
+What skills does this character have?
+
+What bonus is applied for $skill?
+
+> %d
+
+Stunts next.
+
+Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead.
+
+> %s %d %d %s
+
+How many stress boxes does this character have for $stress_track?
+
+> %d
+
+Add an extra, or say "done" to complete character creation.
+
+> %s
