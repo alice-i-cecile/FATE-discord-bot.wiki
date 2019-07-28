@@ -16,7 +16,9 @@ Stress_Tracks: Set of strings
 
 Default_Stress_Boxes: Small positive integer
 
-Default_Consequence_Slots: Unique ascending list of small positive integers
+Consequence_Slots: Unique ascending list of small positive integers
+
+Consequence_Slot_Healing: Unique weakly ascending list of {Scene < Session < Scenario < Milestone}, of the same length as Consequence_Slots.
 
 Skill_List: Set of strings
 
@@ -29,6 +31,8 @@ Stress_Skills: Dictionary of strings which match those found within Skill_List, 
 Aspects: Globally unique list of strings
 
 # Character
+
+Player_Character: Boolean
 
 Description: String
 
