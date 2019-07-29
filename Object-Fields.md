@@ -38,6 +38,12 @@ Name: Game unique string
 
 Aspects: Globally unique list of strings
 
+Challenges: List of Challenges
+
+Contests: List of Contests
+
+Conflicts: List of Conflicts
+
 # Character
 
 Name: Game unique string
