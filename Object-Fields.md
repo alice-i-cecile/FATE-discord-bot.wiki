@@ -56,9 +56,7 @@ Fate points: Small positive integer
 
 Refresh: Small strictly positive integer
 
-Max_*_Stress: Small strictly positive integer
-
-Current_*_Stress: List of boolean values up to the maximum stress of the corresponding type
+Stress: Dictionary mapping stress types to a max and current integer
 
 Consequence_Slots: Unique ascending list of small positive integers
 
