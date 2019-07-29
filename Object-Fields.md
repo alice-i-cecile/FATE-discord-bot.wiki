@@ -64,6 +64,8 @@ Fate_Points: Small positive integer
 
 Boosts: Small positive integer
 
+Invoke_Count: Small positive integer
+
 Total_Refresh: Small strictly positive integer
 
 Current_Refresh: Small strictly positive integer
