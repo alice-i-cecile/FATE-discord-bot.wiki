@@ -48,7 +48,7 @@ Extras: List of strings
 
 Fate points: Small positive integer
 
-Refresh: Small positive integer
+Refresh: Small strictly positive integer
 
 Max_*_Stress: Small strictly positive integer
 
