@@ -56,8 +56,4 @@ Refresh: Small strictly positive integer
 
 Stress: Dictionary mapping stress types to a max and current integer
 
-Consequence_Slots: Unique ascending list of small positive integers
-
-Healing_Consequences: List of boolean values equal in size to Consequence_Slots. Each boolean defaults to False.
-
-Current_Consequences: List of strings equal in size to Consequence_Slots. Each string defaults to "".
+Consequence_Slots: Dictionary mapping Game.Default_Consequence_Slots.keys to strings, interpreting "" as no consequence. 
