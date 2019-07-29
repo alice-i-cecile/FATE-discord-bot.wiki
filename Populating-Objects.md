@@ -155,7 +155,7 @@ Select four skills at Average (+1) bonus by typing in the skill(s) name, separat
 
 Now, select three stunts.
 
-Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead.
+Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), then its recharge period (most are "unlimited") and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead.
 
 > %s %d %d %s
 
@@ -195,7 +195,7 @@ Please enter a skill name, followed by a number indicating the modifier. Unmenti
 
 Stunts next.
 
-Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead. Say "done" to proceed.
+Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), then its recharge period (most are "unlimited") and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead. Say "done" to proceed.
 
 > %s %d %d %s
 
