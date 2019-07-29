@@ -52,6 +52,8 @@ Extras: List of strings
 
 Fate points: Small positive integer
 
+Boosts: Small positive integer
+
 Total_Refresh: Small strictly positive integer
 
 Current_Refresh: Small strictly positive integer
