@@ -26,7 +26,7 @@ Stress_Skills: {Physical: "Physique", Mental: "Will"}
 
 Skill_Cap: 4
 
-Character_Refresh: 3
+Character_Refresh: 6
 
 Character_Initial_Stunts: 3
 
