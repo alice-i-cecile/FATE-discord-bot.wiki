@@ -22,7 +22,9 @@ Consequence_Slot_Healing: Unique weakly ascending list of {Scene < Session < Sce
 
 Skill_List: Set of strings
 
-Iniatiative_Skills: Dictionary of lists which contain strings which match those found within Skill_List, the keys corresponding to Stress_Tracks.
+Character_Initial_Skill_Points: Small positive integer
+
+Initiative_Skills: Dictionary of lists which contain strings which match those found within Skill_List, the keys corresponding to Stress_Tracks.
 
 Stress_Skills: Dictionary of strings which match those found within Skill_List, the keys corresponding to Stress_Tracks.
 
