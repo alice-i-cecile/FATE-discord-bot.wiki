@@ -56,7 +56,7 @@ Aspects: Globally unique list of strings
 
 Skills: Dictionary with the associated Game's Skill_List as keys, and small positive integers as values
 
-Stunts: Table with column one as a unique string listing the name, column two as a small positive integer describing its refresh cost, column three as a small positive integer describing its activation cost in fate points and column four as a string with the stunt's description. 
+Stunts: Table with column one as a unique string listing the name, column two as a small positive integer describing its refresh cost, column three as a small positive integer describing its activation cost in fate points, column four with its recharge period, column five as a string with the stunt's description and column six as whether the ability is on cooldown. 
 
 Extras: List of strings
 
