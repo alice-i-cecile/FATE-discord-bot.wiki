@@ -18,7 +18,7 @@ Stress_Tracks: Set of strings
 
 Default_Stress_Boxes: Small positive integer
 
-Consequence_Slots: Unique ascending list of small positive integers
+Default_Consequence_Slots: Unique ascending list of small positive integers
 
 Consequence_Slot_Healing: Unique weakly ascending list of {Scene < Session < Scenario < Milestone}, of the same length as Consequence_Slots.
 
