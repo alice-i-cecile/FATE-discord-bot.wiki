@@ -18,7 +18,7 @@ Stress_Tracks: Set of strings
 
 Default_Stress_Boxes: Small positive integer
 
-Default_Consequence_Slots: Dictionary of unique, small, positive integers: one of {Scene < Session < Scenario < Milestone} such that the mapping is monotonically nondecreasing. 
+Default_Consequence_Slots: Dictionary mapping unique, small, positive integers to one of {Scene < Session < Scenario < Milestone} such that the mapping is monotonically nondecreasing. 
 
 Skill_List: Set of strings
 
