@@ -28,7 +28,7 @@ Skill_Cap: 4
 
 Character_Refresh: 6
 
-Character_Initial_Stunts: 3
+Character_Initial_Stunts: 0
 
 Stress_Tracks: ["Physical", "Mental"]
 
