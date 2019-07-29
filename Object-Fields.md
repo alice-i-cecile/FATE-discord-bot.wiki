@@ -52,7 +52,9 @@ Extras: List of strings
 
 Fate points: Small positive integer
 
-Refresh: Small strictly positive integer
+Total_Refresh: Small strictly positive integer
+
+Current_Refresh: Small strictly positive integer
 
 Stress: Dictionary mapping stress types to a max and current integer
 
