@@ -22,6 +22,14 @@ What is the highest that these skills can reach? Default power level for charact
 
 > +%d
 
+How many skill points do player characters start with? Based on the number of skills you have created, and the current skill cap, we recommend %d in order to allow for balanced pyramids.
+
+> %d
+
+How many refresh points do player characters start with? The default is 3.
+
+> %d
+
 Next, select the type of stresses characters in this world can encounter, which also determines the types of conflicts which may occur. Default stress types are Physical and Mental.
 
 Please enter a stress type, or say "done" to finish.
