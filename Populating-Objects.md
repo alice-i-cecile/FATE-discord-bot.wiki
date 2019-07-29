@@ -22,7 +22,7 @@ What is the highest that these skills can reach? Default power level for charact
 
 > +%d
 
-How many skill points do player characters start with? Based on the number of skills you have created, and the current skill cap, we recommend %d in order to allow for balanced pyramids.
+How many skill points do player characters start with? Based on the number of skills you have created, and the current skill cap, we recommend at least %d in order to allow for a simple pyramid, and at most %d in order to ensure characters must make meaningful tradeoffs.
 
 > %d
 
