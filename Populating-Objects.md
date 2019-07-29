@@ -127,28 +127,7 @@ Now, create an aspect to match that.
 
 > %s
 
-Next up: skills. Would you like to be a generalist or specialist?
-
-### Generalist
-
-Select one skill at Great (+4) bonus by typing in the skill(s) name, separated by spaces.
-
-> %skill
-
-Select two skills at Good (+3) bonus by typing in the skill(s) name, separated by spaces.
-
-> %skill
-
-Select three skills at Fair (+2) bonus by typing in the skill(s) name, separated by spaces.
-
-> %skill
-
-Select four skills at Average (+1) bonus by typing in the skill(s) name, separated by spaces.
-
-> %skill
-
-
-### Specialist
+Next up: skills. These are your bread-and-butter talents, and determine how competent your character is at various important tasks.
 
 Select one skill at Great (+4) bonus by typing in the skill(s) name, separated by spaces.
 
