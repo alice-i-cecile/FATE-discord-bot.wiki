@@ -94,12 +94,14 @@ Be sure to back-up your data using the push command first!
 
 # Gameplay
 
-**invoke** {character} {aspect}: Applies an Invoke bonus to the next roll made by that character, consuming a Fate point. 
+**invoke** {character} {aspect} [repeat]: Applies an Invoke bonus to the next roll made by that character, consuming a Fate point. 
 If a free invoke is available for the specified character-aspect combination, it is used up first. 
 Invoke bonuses allow the character to choose to either add +2 to their die roll, or reroll all dice once, after the roll results are seen.
+If repeat is specified, invoke this aspect that many times, although only one fate point can be spent in such a manner.
 
-**boost** {character}: Applies an Invoke bonus to the next roll made by that character, consuming a boost. 
+**boost** {character} [repeat]: Applies an Invoke bonus to the next roll made by that character, consuming a boost. 
 Invoke bonuses allow the character to choose to either add +2 to their die roll, or reroll all dice once, after the roll results are seen.
+If repeat is specified, use that many boosts at once.
 
 **compel** {character} {aspect}: Compels the selected character, granting a Fate point if accepted. 
 If rejected, no effect occurs but the character loses a Fate point. 
