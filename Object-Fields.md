@@ -66,6 +66,8 @@ Boosts: Small positive integer
 
 Invoke_Count: Small positive integer
 
+Free_Invocations: Dictionary mapping aspect names to small strictly positive integers
+
 Total_Refresh: Small strictly positive integer
 
 Current_Refresh: Small strictly positive integer
