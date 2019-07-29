@@ -1,5 +1,7 @@
 # Game
 
+Name: Globally unique string
+
 Current_Issues: List of strings
 
 Impending_Issues: List of strings
@@ -30,9 +32,13 @@ Stress_Skills: Dictionary of strings which match those found within Skill_List, 
 
 # Scene
 
+Name: Globally unique string
+
 Aspects: Globally unique list of strings
 
 # Character
+
+Name: Globally unique string
 
 Player_Character: Boolean
 
