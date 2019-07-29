@@ -18,9 +18,7 @@ Stress_Tracks: Set of strings
 
 Default_Stress_Boxes: Small positive integer
 
-Default_Consequence_Slots: Unique ascending list of small positive integers
-
-Consequence_Slot_Healing: Unique weakly ascending list of {Scene < Session < Scenario < Milestone}, of the same length as Consequence_Slots.
+Default_Consequence_Slots: Dictionary of unique, small, positive integers: one of {Scene < Session < Scenario < Milestone} such that the mapping is monotonically nondecreasing. 
 
 Skill_List: Set of strings
 
