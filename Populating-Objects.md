@@ -89,6 +89,101 @@ Would you like to use the story-driven character creation, or the quick one?
 
 ## Story-driven
 
+First up: the high concept. This aspect describes your character's ambitions, goals and role in life.
+
+Please enter your high concept aspect.
+
+> %s
+
+Next, your trouble aspect. This is what complicates your character's existence: a problematic relationship or personal struggle.
+
+Please enter your trouble aspect.
+
+> %s
+
+Now for the Phase Trio! In this phase, you expound upon your character's background, and create aspects to match.
+
+First, describe your character's first adventure.
+
+> %s
+
+Now, create an aspect to match that.
+
+> %s
+
+Next up: describe how you played a supporting role in another player character's adventure.
+
+> %s
+
+Now, create an aspect to match that.
+
+> %s
+
+Finally, describe how you played a supporting role in a different player character's adventure.
+
+> %s
+
+Now, create an aspect to match that.
+
+> %s
+
+Next up: skills. Would you like to be a generalist or specialist?
+
+### Generalist
+
+Select one skill at Great (+4) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Select two skills at Good (+3) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Select three skills at Fair (+2) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Select four skills at Average (+1) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+
+### Specialist
+
+Select one skill at Great (+4) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Select two skills at Good (+3) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Select three skills at Fair (+2) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Select four skills at Average (+1) bonus by typing in the skill(s) name, separated by spaces.
+
+> %skill
+
+Now, select three stunts.
+
+Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead.
+
+> %s %d %d %s
+
+You can purchase additional stunts at the cost of refresh points. Add another stunt as before, or say "done" to proceed.
+
+> %s %d %d %s
+
+You have $refresh refresh points remaining.
+
+Finally, add any extras your character has.
+
+Type in an extra, or say "done" to finish character creation.
+
+> %s
+
 ## Quick
 Let's get this done quickly!
 
@@ -113,7 +208,7 @@ Please enter a skill name, followed by a number indicating the modifier. Unmenti
 
 Stunts next.
 
-Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead.
+Enter another stunt. Enter the stunt name first, followed by it's refresh cost (most cost 1), then its cost to use in Fate Points (most cost 0), and finally the description of what it does. To enter a stunt quickly with default costs, use {name} / {description} in your reply instead. Say "done" to proceed.
 
 > %s %d %d %s
 
