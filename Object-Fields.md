@@ -50,7 +50,7 @@ Stunts: Table with column one as a unique string listing the name, column two as
 
 Extras: List of strings
 
-Fate points: Small positive integer
+Fate_Points: Small positive integer
 
 Boosts: Small positive integer
 
